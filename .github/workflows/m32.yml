@@ -229,8 +229,8 @@ jobs:
           make -C "$GITHUB_WORKSPACE" O="$OUT_DIR" clean -j$(nproc) || true
           make -C "$GITHUB_WORKSPACE" O="$OUT_DIR" mrproper -j$(nproc) || true
 
-          echo "Defconfig: m32_defconfig"
-          make -C "$GITHUB_WORKSPACE" O="$OUT_DIR" -j$(nproc) m32_defconfig
+          echo "Defconfig: a32_slamzdank_defconfig"
+          make -C "$GITHUB_WORKSPACE" O="$OUT_DIR" -j$(nproc) a32_slamzdank_defconfig
 
           echo "Building kernel (${{ matrix.suffix }})..."
           make -C "$GITHUB_WORKSPACE" O="$OUT_DIR" -j$(nproc) \
